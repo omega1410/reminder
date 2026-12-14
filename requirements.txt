@@ -1,0 +1,5 @@
+win11toast
+pystray
+pillow
+python-dateutil
+pyinstaller
